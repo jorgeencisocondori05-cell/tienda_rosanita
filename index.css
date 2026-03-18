@@ -1,0 +1,125 @@
+html, body {
+  margin: 0;
+  height: 100%;
+}
+
+
+
+.div1 {
+  display: grid;
+  grid-template-rows: 0.3fr 3fr;
+  background-color: #e5798b;
+  height: 100vh;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+
+.div1_1 {
+  border: 1px solid rgb(58, 58, 61);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.div1_2 {
+  border: 1px solid rgb(58, 58, 61);
+  display: grid;
+  grid-template-columns: 0.15fr 1fr;
+}
+
+.derecha_index {
+  border: 1px solid rgb(58, 58, 61);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+.izquierda_index {
+  border: 1px solid rgb(58, 58, 61);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  
+  gap: 10px;
+  padding-top: 20px;
+}
+
+.Button {
+  width: 90%;
+  padding: 20px;
+  gap: 20px;
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: inline-block;
+  text-align: center;
+  font-weight: bold;
+  padding: 0.7em 2em;
+  border: 3px solid #FF0072;
+  border-radius: 2px;
+  position: relative;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.1);
+  color: #FF0072;
+  text-decoration: none;
+  transition: 0.3s ease all;
+  z-index: 1;
+}
+
+button:before {
+  transition: 0.5s all ease;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  right: 50%;
+  bottom: 0;
+  opacity: 0;
+  content: '';
+  background-color: #FF0072;
+  z-index: -1;
+}
+
+button:hover, button:focus {
+  color: white;
+}
+
+button:hover:before, button:focus:before {
+  transition: 0.5s all ease;
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+.debajo_botones {
+  border: 1px solid #000000;
+  width: 100%;
+  height: 100%;
+  display: flex;             /* necesario para usar align-items y justify-content */
+  align-items: center;       /* centra verticalmente */
+  justify-content: flex-start; 
+  flex-direction: column;
+  padding-top: 40px;  /* centra horizontalmente */
+  background-color: white;
+  gap:40px
+}
+
+
+.imagen1 {
+  width: 90%;
+  height: auto;
+}
+
+.derecha_index {
+  display: flex;
+  flex-direction:row
+}
+.derecha_div {
+  width: 90%;
+  height: 90%;
+  border: 1px solid #000000;
+  background-color: #ff6e89;
+  border-radius: 10px;
+  margin: 20px;
+}
